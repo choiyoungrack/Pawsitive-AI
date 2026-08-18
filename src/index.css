@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F4F1EA;
+    --bg-stone: #E8E4D8;
+    --text-primary: #1A1A1A;
+    --text-muted: #8C8273;
+    --accent-terracotta: #D4A373;
+  }
+
+  body {
+    background-color: #F4F1EA;
+    color: #1A1A1A;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-title {
+    font-family: 'Playfair Display', 'Noto Serif KR', serif;
+  }
+}
+
+.font-serif-kr {
+  font-family: 'Noto Serif KR', 'Playfair Display', serif;
+}
+
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+
+.artistic-card {
+  background-color: #FFFFFF;
+  border: 1px solid rgba(26, 26, 26, 0.12);
+  box-shadow: 0 4px 20px -2px rgba(26, 26, 26, 0.04);
+}
+
+.artistic-stone-card {
+  background-color: #E8E4D8;
+  border: 1px solid rgba(26, 26, 26, 0.15);
+}
+
+.artistic-border {
+  border-color: #1A1A1A;
+}
+
+/* Custom scrollbar matching paper aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F4F1EA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4A373;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1A1A1A;
+}
+

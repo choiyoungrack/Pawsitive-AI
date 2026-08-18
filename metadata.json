@@ -1,0 +1,6 @@
+{
+  "name": "Pawsitive AI",
+  "description": "Comprehensive AI Pet Care Companion with Health AI Scan, Health Logs, Supply Depletion Predictor, Reports & Love Score.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
